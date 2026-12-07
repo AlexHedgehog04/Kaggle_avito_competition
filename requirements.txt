@@ -1,0 +1,14 @@
+# Черновик: версии закрепим после проверки локального окружения (этап 0).
+numpy
+pandas
+pyarrow
+scikit-learn
+catboost
+lightgbm
+matplotlib
+seaborn
+pyyaml
+jupyter
+kaggle
+pytest
+ruff

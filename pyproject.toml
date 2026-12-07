@@ -1,0 +1,19 @@
+[project]
+name = "avito"
+version = "0.1.0"
+description = "Learning project: Kaggle Avito Demand Prediction"
+requires-python = ">=3.11"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
